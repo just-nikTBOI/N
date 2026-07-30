@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>4 Flexbox блоки</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Oswald&family=Lobster&family=Montserrat&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f2f2f2;
+        }
+
+        /* Батьківський div */
+        .container {
+            display: flex;
+            justify-content: center; /* по головній осі */
+            align-items: center; /* по додатковій осі */
+            gap: 20px;
+            min-height: 100vh;
+            flex-wrap: wrap;
+        }
+
+        /* Дочірні div */
+        .box {
+            width: 300px;
+            padding: 10px;
+            text-align: center;
+            background-color: white;
+        }
+
+        .box img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .box1 {
+            border: 4px solid red;
+            height: 300px;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        .box2 {
+            border: 4px solid blue;
+            height: 250px;
+            font-family: 'Oswald', sans-serif;
+        }
+
+        .box3 {
+            border: 4px solid green;
+            height: 350px;
+            font-family: 'Lobster', cursive;
+        }
+
+        .box4 {
+            border: 4px solid orange;
+            height: 280px;
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="box box1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxgIjroVNiwEf1eRvBweetJiBMYAOXHha5DlADhegBXQ&s=10" alt="Фото 1">
+            <p>Перший div.</p>
+        </div>
+
+        <div class="box box2">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTahJB6RZN4gGUY0EhgzSYXJOSwqOyYyWKxFqVoD9s_ug&s=10" alt="Фото 2">
+            <p>Другий div.</p>
+        </div>
+
+        <div class="box box3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqgd5rrnrx4SnkTpqt_EqCd30-VCjR8Cg-gluQdYvxrQ&s=10" alt="Фото 3">
+            <p>Третій div.</p>
+        </div>
+
+        <div class="box box4">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUmHZYleaI8qkFfo-TcLCqH6MQFhnsVfROTCYNqSWDWw&s=10" alt="Фото 4">
+            <p>Четвертий div.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
